@@ -1,0 +1,3 @@
+- insert:
+    - id: char-counter
+      name: 'dsh-char-counter'

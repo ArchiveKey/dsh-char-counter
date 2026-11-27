@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <!-- Reply area: outgoing text lines above the composer. -->
+  <g fill="#8b96a3" opacity="0.55">
+    <rect x="96" y="52" width="360" height="10" rx="5"/>
+    <rect x="96" y="74" width="300" height="10" rx="5"/>
+    <rect x="96" y="96" width="330" height="10" rx="5"/>
+  </g>
+
+  <!-- Composer card. -->
+  <rect x="72" y="146" width="496" height="112" rx="18" fill="none" stroke="#8b96a3" stroke-opacity="0.5" stroke-width="2"/>
+
+  <!-- Existing statistic pills on the dock line. -->
+  <g fill="none" stroke="#8b96a3" stroke-opacity="0.55" stroke-width="1.5">
+    <rect x="96" y="214" width="86" height="26" rx="13"/>
+    <rect x="194" y="214" width="74" height="26" rx="13"/>
+  </g>
+
+  <!-- The new character-counter pill, highlighted. -->
+  <rect x="290" y="214" width="190" height="26" rx="13" fill="#2f6f9f" fill-opacity="0.14" stroke="#2f6f9f" stroke-width="1.8"/>
+  <g fill="#2f6f9f">
+    <rect x="306" y="221" width="12" height="1.8" rx="0.9"/>
+    <rect x="306" y="226" width="12" height="1.8" rx="0.9"/>
+    <rect x="306" y="231" width="8" height="1.8" rx="0.9"/>
+  </g>
+  <g fill="#2f6f9f">
+    <rect x="330" y="222" width="52" height="4" rx="2"/>
+    <rect x="396" y="222" width="40" height="4" rx="2"/>
+    <rect x="448" y="222" width="20" height="4" rx="2" opacity="0.5"/>
+  </g>
+  <circle cx="330" cy="231" r="2" fill="#2f6f9f" opacity="0.6"/>
+
+  <!-- Separator dot between the two readings. -->
+  <circle cx="388" cy="231" r="2.5" fill="#2f6f9f" opacity="0.5"/>
+
+  <!-- Example numeric readings as bars, no lettering. -->
+  <g fill="#2f6f9f" opacity="0.85">
+    <rect x="398" y="228" width="16" height="6" rx="3"/>
+    <rect x="450" y="228" width="22" height="6" rx="3"/>
+  </g>
+</svg>

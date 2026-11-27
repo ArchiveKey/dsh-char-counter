@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Character counter",
+    "description": "Adds two pills to the statistics row under the message composer. The first reads the latest reply live: characters thought and output for this turn, each with its speed in characters per second. The second shows whole-conversation totals for characters thought and characters output, computed from the full session log so older pages and compaction do not shrink them. The live pill hides before the first character and while waiting for the next reply.",
+    "detail": "docs/DETAIL.md"
+  }
+}
